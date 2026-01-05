@@ -1,0 +1,6 @@
+tensorflow
+flask
+pillow
+kagglehub
+numpy
+python-json-logger
